@@ -1,0 +1,3 @@
+EXERCÍCIO COM DADOS FICTÍCIOS. Não representa cliente ou resultado da Performídias.
+Períodos: 01–25/10/2026 e 01–25/11/2026, ambos com 25 dias; estoque simulado em 26/11/2026. Receita em BRL, líquida de cancelamentos e devoluções nesta base didática.
+Sem tráfego, custos, margens ou histórico de estoque. Não permite concluir causa da variação, lucro ou retorno de anúncios.

@@ -1,0 +1,4 @@
+sku,produto,categoria,unidades_outubro_1_a_25,unidades_novembro_1_a_25,receita_outubro_1_a_25,receita_novembro_1_a_25,estoque_atual
+SKU-A,Produto A,Categoria A,100,80,10000,8000,120
+SKU-B,Produto B,Categoria B,40,60,8000,12000,8
+SKU-C,Produto C,Categoria C,30,30,4500,4500,90

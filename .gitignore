@@ -1,0 +1,15 @@
+# Dados operacionais e configurações privadas
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+dados/
+analises/
+contexto/*.local.md
+contexto/minha-loja-preenchida.md
+.codex/
+.claude/
+contexto/minha-loja.md
